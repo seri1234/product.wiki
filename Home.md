@@ -104,7 +104,7 @@ Go,Scala,Ruby,Kotlin,CI/CD,docker,CDN,AWS,GCP,GAE,機械学習
 単体/統合テスト、より複雑なデータベース設計、Ruby
 
 ### その他使ったことのある言語
-C,asembriアセンブリ言語
+C,アセンブリ言語,VHDL
 
 ### 
 
