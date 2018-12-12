@@ -10,6 +10,10 @@ https://frozen-reef-18648.herokuapp.com/
 
 ご自由に書き込みや削除してみてください。
  
+リポジトリ
+
+https://github.com/seri1234/product
+
 ### 動作確認環境
 
 PC chromeバージョン: 71.0.3578.80　　スマホ iOS版 chromeバージョン47.02526.107
@@ -21,12 +25,12 @@ PC chromeバージョン: 71.0.3578.80　　スマホ iOS版 chromeバージョ�
 
 ## 作品の説明
 ### 記事投稿サービス
-・記事を自由に閲覧、投稿、削除、できるサービスです。投稿と削除機能については認証機能を使い、パスワードをかけています
+・記事を自由に閲覧、投稿、削除できるサービスです。投稿と削除機能については認証機能を使い、パスワードをかけています
 
 ### なぜ記事投稿サービスを作ろうと思ったのか
 
 メディア系のサービスは多くのweb系の会社で使われ、技術的にもweb系において広く使われる基本的な要素が多いため、開発で得た知見は仕事に活かせる可能性が高く、潰しが利きやすいと判断しました。
-また、将来的に自分で技術ブログを書きたいと思っているので、その際自作できたら良いと。
+また、将来的に自分で技術ブログを書きたいと思っているので、その際自作できたら良いかなと。
 
 ****
 ### 設計
@@ -39,7 +43,7 @@ PC chromeバージョン: 71.0.3578.80　　スマホ iOS版 chromeバージョ�
 * 管理ユーザログイン機能
 * 管理ユーザログアウト機能
 
-ページ URL一覧
+ページURL設計一覧
 
 
 |メソッド| 画面 | URL  | 説明 |
@@ -49,7 +53,7 @@ PC chromeバージョン: 71.0.3578.80　　スマホ iOS版 chromeバージョ�
 |GET|記事削除機能|/delete|ログイン後、過去の記事を削除できる |
 |GET|ログアウト|/logout|ログアウト|
 
-Web API の URL一覧
+Web API　URL設計の一覧
 
 | メソッド | URL | 説明 |
 |:---|:---|---:|
@@ -68,7 +72,7 @@ Web API の URL一覧
 * ホスティングサービス  　Heroku
 * コード/バージョン管理サービス   Git/GitHub
 * セキュリティの強化 helmetモジュール(X-Powered-Byヘッダ情報の除去)
-*単体/統合テスト　　　　mocha/supertest
+* 単体/統合テスト　　　　mocha/supertest
 
 
 
@@ -97,11 +101,28 @@ Web API の URL一覧
 
 ***
 
-### 興味のある言語、技術要素
+### 学習に使った書籍、webサイト、オンラインプログラミング学習サービス
+ 書籍
+ * サーバサイドJavaScript Node.js入門
+ * イラスト図解式 この一冊で全部わかるWeb技術の基本
+ * Webを支える技術 ―― HTTP，URI，HTML，そしてREST
+
+webサイト
+ * N予備校　プログラミング入門 Webアプリコース　　https://www.nnn.ed.nico/pages/programming/
+ * Qiita    https://qiita.com/
+ *  Stack Overflow  https://ja.stackoverflow.com/
+ * node.js公式ドキュメント　　https://nodejs.org/en/docs/
+ * Express公式ドキュメント　　https://expressjs.com/en/4x/api.html
+ * pug公式ドキュメント　　　　https://pugjs.org/api/getting-started.html
+ * Sequelize公式ドキュメント　 http://docs.sequelizejs.com/
+
+***
+
+### 今後勉強したい興味のある言語、技術要素
 Go,Scala,Ruby,Kotlin,CI/CD,docker,CDN,AWS,GCP,GAE,機械学習
 
 ### 勉強中の言語、技術
-単体/統合テスト、より複雑なデータベース設計、Ruby
+単体/統合テスト、より複雑なデータベース設計、セキュリティ
 
 ### その他使ったことのある言語
 C,アセンブリ言語,VHDL
