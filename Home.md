@@ -10,7 +10,7 @@ https://frozen-reef-18648.herokuapp.com/
 
 ご自由に書き込みや削除してみてください。
  
-リポジトリ
+ソースコードリポジトリ
 
 https://github.com/seri1234/product
 
