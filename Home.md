@@ -66,7 +66,7 @@ Web API　URL設計の一覧
 
 
 ### 使用した言語、技術要素
-* 開発,仮想環境   vagrant　VirtualBox ubuntu, VisualStudioCode, Rlogin
+* 開発,仮想環境   vagrant VirtualBox ubuntu, VisualStudioCode, Rlogin
 * 言語,FW	    node.js/Express,JavaScript(ES6),HTML/CSS(pug/旧jade,Bootstrapレスポンシブデザインへの対応)
 * DB		    PostgreSQL,O/RマッパーSequelize
 * ホスティングサービス  　Heroku
