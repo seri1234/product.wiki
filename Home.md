@@ -123,6 +123,15 @@ Go,Scala,Ruby,Kotlin,CI/CD,docker,CDN,AWS,GCP,GAE,機械学習
 
 ### 勉強中の言語、技術、付け足したい機能
 より高度な単体/統合テスト、より複雑なデータベース設計、セキュリティ、ページネーション機能
+ruby on railes,paython
+
+
+また業務では使うことは無いかもしれませんが機械学習,AIにも興味があり、触り程度ではありますがUdemyの学習サービスを参考にpython、機械学習ライブラリを使って機械学習,AIを使ったwebアプリを弄ってみています。
+
+
+機械学習　Udemy みんなのAI講座 ゼロからPythonで学ぶ人工知能と機械学習  pythonの基礎、scikit-learnによる文字認識,NNを利用したデータ分類
+
+深層学習  Udemy【YOLOとSSDを使った】実践物体検出　　　　　　　　python,googlecolab、AWS EC2を使ったYOLO法とSSD法による物体検出
 
 ### その他使ったことのある言語
 C,アセンブリ言語,VHDL
