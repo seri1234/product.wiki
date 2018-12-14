@@ -107,14 +107,13 @@ Web API　URL設計の一覧
 
 ***
 
-### 今回の学習に使った書籍、webサイト、オンラインプログラミング学習サービス
+### 今回の学習の参考にした書籍、webサイト、オンラインプログラミング学習サービス
  書籍
  * サーバサイドJavaScript Node.js入門
  * イラスト図解式 この一冊で全部わかるWeb技術の基本
  * Webを支える技術 ―― HTTP，URI，HTML，そしてREST
 
 webサイト
- * N予備校　プログラミング入門 Webアプリコース　　https://www.nnn.ed.nico/pages/programming/
  * Qiita    https://qiita.com/
  *  Stack Overflow  https://ja.stackoverflow.com/
  * node.js公式ドキュメント　　https://nodejs.org/en/docs/
