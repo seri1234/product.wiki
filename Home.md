@@ -128,7 +128,7 @@ Go,Scala,Ruby,Kotlin,CI/CD,docker,CDN,AWS,GCP,GAE,機械学習
 
 ### 勉強中の言語、技術、付け足したい機能
 
-Ruby,Ruby on Rails(progateにてがっつり勉強中),python(Udemyにて少し勉強中)
+Ruby,Ruby on Rails(progateにてがっつり勉強中),python(Udemyにて勉強中)
 
 より高度な単体/統合テスト、より複雑なデータベース設計、セキュリティ、ページネーション機能
 
