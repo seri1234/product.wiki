@@ -2,7 +2,7 @@
 
 ***
 
-* ###  成果物-記事投稿サービス
+* ###  成果物-node.js/Express 記事投稿サービス
 https://frozen-reef-18648.herokuapp.com/
 
 
