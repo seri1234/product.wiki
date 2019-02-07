@@ -124,11 +124,11 @@ webサイト
 ***
 
 ### 今後勉強したい、興味のある言語、技術要素
-Go,Scala,Ruby,Kotlin,CI/CD,docker,CDN,AWS,GCP,GAE,機械学習
+Go,Scala,Kotlin,CI/CD,docker,CDN,AWS,GCP,GAE
 
 ### 勉強中の言語、技術、付け足したい機能
 
-Ruby,Ruby on Rails(progateにてがっつり勉強中),python(Udemyにて勉強中)
+Ruby,Ruby on Rails(がっつり勉強中)
 
 より高度な単体/統合テスト、より複雑なデータベース設計、セキュリティ、ページネーション機能
 
