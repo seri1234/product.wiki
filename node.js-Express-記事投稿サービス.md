@@ -153,7 +153,7 @@ Ruby,Ruby on Rails(がっつり勉強中)
 python,googlecolab、AWS EC2を使ったYOLO法とSSD法による物体検出
 
 ### その他使ったことのある言語
-C,アセンブリ言語,JAVA,VHDL
+C,アセンブリ言語,VHDL
 
 ### 
 
